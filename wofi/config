@@ -12,4 +12,4 @@ show_all=false
 term=kitty
 insensitive=true
 print_command=true
-gtk_dark=false
+gtk_dark=true

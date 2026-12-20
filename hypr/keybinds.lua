@@ -17,7 +17,7 @@ hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("quickshell -c HyprQuickFrame -n"))
 hl.bind(mainMod .. " + T", hl.dsp.window.float({ action = "toggle" }))
 hl.bind("SUPER + SHIFT + T", hl.dsp.window.pin()) -- NOTE: pin() is newer/less documented, verify it toggles pin on the focused window as expected
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(vars.menu))
-hl.bind(mainMod .. " + comma", hl.dsp.exec_cmd("rofimoji --selector wofi"))
+hl.bind(mainMod .. " + period", hl.dsp.exec_cmd("hypremoji"))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle
 
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("zen-browser"))

@@ -10,7 +10,7 @@
 local M = {}
 
 M.terminal = "kitty"
-M.fileManager = "nautilus"
+M.fileManager = "hyprfm"
 M.menu = "wofi --show drun"
 M.menu_logout = "pkill wlogout || wlogout -b 2 -c 10 -r 10"
 M.taskmanager = "pgrep -x resources && pkill -x resources || resources"

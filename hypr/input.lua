@@ -30,6 +30,6 @@ hl.gesture({
 -- Example per-device config
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
 hl.device({
-    name = "Super Cool Mouse",
+    name = "Logitech Pro X SuperLight2",
     sensitivity = -0.5,
 })

@@ -42,27 +42,19 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name = "gwenview-float",
-    match = { class = "org.kde.gwenview" },
-    float = true,
-    center = true,
-    size = "1200 800",
-})
-
-hl.window_rule({
-    name = "veadotube-float",
-    match = { class = "veadotube-mini" },
-    float = true,
-    center = true,
-    size = "800 700",
-})
-
-hl.window_rule({
     name = "Resources-float",
-    match = { class = "net.nokyan.Resources" },
+    match = { class = "org.gnome.Resources" },
     float = true,
     center = true,
     size = "850 600",
+})
+
+hl.window_rule({
+    name = "HyprEmoji-float",
+    match = { class = "dev.musagy.hypremoji" },
+    float = true,
+    center = false,
+    size = "500 500",
 })
 
 hl.window_rule({
@@ -84,10 +76,16 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name = "obs-projector-workspace10",
+    name = "obs-projector-workspace11",
     match = {
         class = "^com\\.obsproject\\.Studio$",
         title = "^Projector - Preview$",
     },
-    workspace = "10 silent",
+    workspace = "11 silent",
+})
+
+hl.window_rule({
+    name = "gtk-file-picker-opacity",
+    match = { class = "^xdg-desktop-portal-gtk$" },
+    opacity = 0.85,
 })

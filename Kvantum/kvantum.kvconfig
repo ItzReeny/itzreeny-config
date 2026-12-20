@@ -2,6 +2,6 @@
 theme=Nordic-Darker
 
 [Applications]
-KvAdapta=konsole
+KvAdapta=qbittorrent
 KvArc=konsole
 Nordic-Darker=dolphin

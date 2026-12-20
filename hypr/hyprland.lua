@@ -7,9 +7,9 @@
 -- https://wiki.hypr.land/Configuring/Start/
 
 require("envs")
+require("autostart")
 require("monitors")
 require("variables")
-require("autostart")
 require("permissions")
 require("looknfeel")
 require("animations")
