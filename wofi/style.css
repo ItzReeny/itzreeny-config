@@ -1,18 +1,16 @@
-
 /* Nord Palette */
-@define-color accent  #88C0D0;
-@define-color accent2 #81A1C1;
-@define-color txt     #D8DEE9;
-@define-color bg      #2E3440;
-@define-color bg2     #3B4252;
-@define-color bg3     #434C5E;
+@define-color accent  rgba(136, 192, 208, 1.0);
+@define-color accent2 rgba(129, 161, 193, 1.0);
+@define-color txt     rgba(216, 222, 233, 1.0);
+@define-color bg      rgba(46, 52, 64, 0.65);
+@define-color bg2     rgba(59, 66, 82, 0.65);
+@define-color bg3     rgba(67, 76, 94, 0.65);
 
 /* Global */
 * {
     font-family: 'noto sans mono';
     font-size: 14px;
 }
-
 /* Window */
 window {
     margin: 0px;
@@ -27,7 +25,7 @@ window {
     padding: 10px;
     border: none;
     border-radius: 5px;
-    background-color: @bg;
+    background-color: transparent;
 }
 
 /* Outer Box */
@@ -36,7 +34,7 @@ window {
     padding: 10px;
     border: none;
     border-radius: 5px;
-    background-color: @bg;
+    background-color: transparent;
 }
 
 /* Scroll */
